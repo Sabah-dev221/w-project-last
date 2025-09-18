@@ -1,0 +1,23 @@
+div{
+    display: flex;
+    justify-content: center;
+}
+table{
+    padding-top: 10%;
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background-color: rgba(8, 132, 84, 0.578);
+    color: #0a0a0a;
+    overflow: hidden;
+    border-radius: 10px;
+    flex: content;
+}
+thead{
+    background-color: #16a085;
+    text-align: left;
+}
+th ,td{
+    padding: 15px 10px;
+    border: #6d8907 double;
+}

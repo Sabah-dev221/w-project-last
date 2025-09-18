@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="../bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- Toastr -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+        <header class="header">
+      <h1 id="logo">Rare Animal</h1>
+      <nav class="image">
+        <img id="img" src="../image/redpanda0.webp" alt="" />
+      </nav>
+      <ul class="nav justify-content-center">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="../index.html">Home</a
+          >
+        <li class="nav-item">
+          <a class="nav-link" href="gallary.html">Gallery</a>
+        </li>  
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="animal.html">Animal</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="mix.html">Videos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="register.html">Register</a>
+        </li>
+       
+      </ul>
+    </header>
+    <div class="login-box">
+      <h2>Login</h2>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <input type="password" id="password" placeholder="Password" required>
+      <button id="loginBtn">Login</button>
+      <div class="create-account">
+      <i class="fa-solid fa-user-plus"></i> Create Account
+    </div>
+    </div>
+        <!-- Register Modal -->
+    <div class="modal" id="registerModal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h3>Create New Account</h3>
+        <form action="../index.html">
+          <input type="text" id="newName" placeholder="Full Name">
+          <input type="email" id="newEmail" placeholder="Email Address">
+          <input type="password" id="newPassword" placeholder="Password">
+          <button id="registerBtn">Register</button>
+          <button id="backToLoginBtn">Back to Login</button>
+        </form>
+      </div>
+    </div>
+    <footer class="footer">
+      <p>&copy; 2025 Rare Animals. All rights reserved.</p>
+    </footer>
+    <script type="" src="../js/register.js"></script>
+    <script type="text/javascript" src="engine0/wowslider.js"></script>
+    <script type="text/javascript" src="engine0/script.js"></script>
+    <script src="../bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Toastr -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+    <!-- JS -->
+
+</body>
+</html>

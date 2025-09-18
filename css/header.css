@@ -1,0 +1,115 @@
+body{
+    background-color: rgba(39, 109, 64, 0.914);
+}
+.header{
+    background-color: #2f5d30;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    color: rgb(255, 255, 255);
+   
+}
+
+#logo{
+    font-weight: bold;
+    text-align: left;
+    font-size: 25px;
+    margin-bottom: 10px;
+
+}
+
+ul{
+    
+    list-style: none;
+    gap: 20px;
+    text-align: right;
+    margin: 0;
+    padding: 0;
+    
+}
+
+.nav-item a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s;
+
+}
+
+#img{
+    width: 60px;
+    height: 60px;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+.nav-item a:hover{
+    color: #ffd700;
+}
+
+.footer{
+    background-color: #2f5d30;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    color: rgb(255, 255, 255);
+    
+}    
+
+
+/* الميديا كويري للشاشات  */
+@media (max-width: 768px) {
+  .header,
+  .footer {
+    flex-direction: column;       
+    text-align: center;          
+     padding: 15px 20px;           
+  }
+
+  #logo {
+    font-size: 20px;             
+    margin-bottom: 10px;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: row;      
+    gap: 10px;                   
+    padding: 0;
+    margin: 10px 0 0 0;
+  }
+
+  #img {
+    width: 50px;                 
+    height: 50px;
+    margin-bottom: 10px;
+  }
+
+  .nav-item a {
+    font-size: 16px;              
+  }
+}
+
+/* للشاشات الأصغر (مثل الموبايل جداً) */
+@media (max-width: 480px) {
+  #logo {
+    font-size: 18px;
+  }
+
+  .nav-item a {
+    font-size: 14px;
+  }
+
+  #img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+form input{
+  width: 100%;
+  gap: 10px;
+  background-color: blanchedalmond;
+}

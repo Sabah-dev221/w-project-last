@@ -1,0 +1,36 @@
+.ani-info{
+    display: flex;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    align-items: center;
+    transition: 0.3s;
+}
+.ani-info:hover{
+    transform: scale(1.02);
+}
+.ani-info aside{
+    flex: 1;
+    min-width: 200px;
+}
+.ani-info aside img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-color: black;
+    border-radius: 10px;
+}
+.ani-info section{
+    flex: 2;
+    padding: 20px;
+}
+.ani-info section h1{
+    text-align: center;
+    color: rgb(164, 174, 21);
+}
+
+@media (max-width: 768px){
+    .ani-info aside{
+        width: 100%;
+    }
+}
